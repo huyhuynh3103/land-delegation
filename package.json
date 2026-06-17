@@ -1,0 +1,19 @@
+{
+  "name": "active-agreements",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "force-terminate": "tsx src/force-terminate.ts"
+  },
+  "dependencies": {
+    "@trezor/connect": "^9.4.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
